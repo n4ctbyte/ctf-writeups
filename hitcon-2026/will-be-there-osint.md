@@ -11,7 +11,7 @@
 
 > "Will be there OSINT?"
 > Simple Ans: Sure!
-> Sorry, I was travelling and couldn't provide additional interesting challenges. But and OSINT challenge should be manageable!
+> Sorry, I was travelling and couldn't provide additional interesting challenges. But an OSINT challenge should be manageable!
 >
 > Submit the location's full Plus Code in uppercase.
 > Flag format: hitcon{XXXXXXXX+XX}

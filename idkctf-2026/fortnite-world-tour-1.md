@@ -24,16 +24,21 @@ As always, let's do a reverse image sear- nah nah I'll try to not use reverse im
 First, let's find the country. This is the easy part because it's obviously `USA`. Why? Let me explain below.
 
 **Master Image (We will use this image very often)**
+
 ![Details](img/fortnite-world-tour-1-details.png)
 
 Look at these two signs: `STOP` (red square) and `right turn only` (dark blue square). Stop signs like this are found almost everywhere, but this black-on-white ONLY design is much more distinctive. It is typical of the `USA` and `Australia`, which each have their own MUTCD named standard (the US Manual on Uniform Traffic Control Devices, and Australia's AS 1742, Manual of Uniform Traffic Control Devices).
 
 **USA sign**
+
 ![USA right turn only sign](img/fortnite-world-tour-1-usa.png)
+
 **Source:** [Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_MUTCD-influenced_traffic_signs#Mandatory_or_permitted_actions)
 
 **Australia sign**
+
 ![Australia right turn only sign](img/fortnite-world-tour-1-aus.png)
+
 **Source:** [Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_MUTCD-influenced_traffic_signs#Mandatory_or_permitted_actions)
 
 Just from one `right turn only` sign, we can narrow almost 200 countries down to two strong candidates: `USA` and `Australia`. That's how useful this `MUTCD` style sign is!
@@ -41,21 +46,29 @@ Just from one `right turn only` sign, we can narrow almost 200 countries down to
 So why `USA` and not `Australia`? Look at the `right turn only` sign again. It tells drivers leaving this exit to turn right into the nearest lane, so traffic in that lane flows from left to right. That means this country drives on the **right** side of the road, while `Australia` drives on the **left**. The cars in the light blue square (right) and pink square (left) also fit this direction.
 
 **Australia driving side**
+
 ![Australia driving side](img/fortnite-world-tour-1-drive-side-aus.png)
+
 **Source:** [PlonkIt](https://www.plonkit.net/australia)
 
 **USA driving side**
+
 ![USA driving side](img/fortnite-world-tour-1-usa-driving-side.png)
+
 **Source:** [PlonkIt](https://www.plonkit.net/united-states)
 
 Need more proof that this is USA? Enjoy!
 
 1. Look at the `white square` in the `Master Image`. That is a thin metal signpost with many small holes.
+
 ![USA thin signposts](img/fortnite-world-tour-1-thin-pole.png)
+
 **Source:** [PlonkIt](https://www.plonkit.net/united-states)
 
 2. Look at the `yellow square`. The license plate is short compared to European license plates.
+
 ![USA short license plate](img/fortnite-world-tour-1-license.png)
+
 **Source:** [PlonkIt](https://www.plonkit.net/united-states)
 
 So `stop sign` + `right turn only sign` + `drive on right` + `thin metal signpost with many small holes` + `short license plate`, the answer is `USA`!
@@ -67,6 +80,7 @@ Now we've got the country! Let's narrow it down to the state. Spoiler: I found s
 Look at the license plate once again. Looks like it is white. But there are so many states that use white license plate.
 
 **License plate in USA**
+
 ![USA states license plate](img/fortnite-world-tour-1-license-plate.png)
 
 While looking at the photo once again, I noticed 2 things:
@@ -75,6 +89,7 @@ While looking at the photo once again, I noticed 2 things:
 2. This one is huge and I hate myself for not noticing it earlier. What is it? It's the palm tree (well, I think so)! Look at the top right of the photo and you'll see a tree sticking out higher than the trees around it. We can only see its leaves, but my gut says it's a palm tree. Palm trees grow in several US states, but the first ones that popped into my head were `Florida` and `Hawaii`!
 
 **Palm Tree (orange square)**
+
 ![Details](img/fortnite-world-tour-1-details.png)
 
 ### Step 3: The Exact Location
@@ -90,6 +105,7 @@ Okay so we got the state candidates, which are `Florida` and `Hawaii`. I'll star
 Yep! The red background and white letters match! Now let's examine the `Lucky Strike` locations in `Florida` one by one. And on the second attempt, BOOM, I got the right one!
 
 **Exact spot**
+
 ![Lucky Strike Boca Raton](img/fortnite-world-tour-1-lucky-strike.png)
 
 And there are our palm trees! The red square is where the photo was taken and the blue square marks the palm trees.

@@ -13,7 +13,7 @@
 > i really like fortnite and im trying to find really cool places around the world. i heard theres a place named after a fortnite location near here! can you tell me where i am? Flag format: idk{fortnite_location_state}
 
 **Attachment:** `chall.png`
-![Fortnite World Tour 1 Challenge Image](img/fortnite-world-tour-1.png)
+![Fortnite World Tour 1 Challenge Image](img/fortnite-world-tour-1.webp)
 
 ---
 
@@ -25,19 +25,19 @@ First, let's find the country. This is the easy part because it's obviously `USA
 
 **Master Image (We will use this image very often)**
 
-![Details](img/fortnite-world-tour-1-details.png)
+![Details](img/fortnite-world-tour-1-details.webp)
 
 Look at these two signs: `STOP` (red square) and `right turn only` (dark blue square). Stop signs like this are found almost everywhere, but this black-on-white ONLY design is much more distinctive. It is typical of the `USA` and `Australia`, which each have their own MUTCD named standard (the US Manual on Uniform Traffic Control Devices, and Australia's AS 1742, Manual of Uniform Traffic Control Devices).
 
 **USA sign**
 
-![USA right turn only sign](img/fortnite-world-tour-1-usa.png)
+![USA right turn only sign](img/fortnite-world-tour-1-usa.webp)
 
 **Source:** [Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_MUTCD-influenced_traffic_signs#Mandatory_or_permitted_actions)
 
 **Australia sign**
 
-![Australia right turn only sign](img/fortnite-world-tour-1-aus.png)
+![Australia right turn only sign](img/fortnite-world-tour-1-aus.webp)
 
 **Source:** [Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_MUTCD-influenced_traffic_signs#Mandatory_or_permitted_actions)
 
@@ -47,13 +47,13 @@ So why `USA` and not `Australia`? Look at the `right turn only` sign again. It t
 
 **Australia driving side**
 
-![Australia driving side](img/fortnite-world-tour-1-drive-side-aus.png)
+![Australia driving side](img/fortnite-world-tour-1-drive-side-aus.webp)
 
 **Source:** [PlonkIt](https://www.plonkit.net/australia)
 
 **USA driving side**
 
-![USA driving side](img/fortnite-world-tour-1-usa-driving-side.png)
+![USA driving side](img/fortnite-world-tour-1-usa-driving-side.webp)
 
 **Source:** [PlonkIt](https://www.plonkit.net/united-states)
 
@@ -61,13 +61,13 @@ Need more proof that this is USA? Enjoy!
 
 1. Look at the `white square` in the `Master Image`. That is a thin metal signpost with many small holes.
 
-![USA thin signposts](img/fortnite-world-tour-1-thin-pole.png)
+![USA thin signposts](img/fortnite-world-tour-1-thin-pole.webp)
 
 **Source:** [PlonkIt](https://www.plonkit.net/united-states)
 
 2. Look at the `yellow square`. The license plate is short compared to European license plates.
 
-![USA short license plate](img/fortnite-world-tour-1-license.png)
+![USA short license plate](img/fortnite-world-tour-1-license.webp)
 
 **Source:** [PlonkIt](https://www.plonkit.net/united-states)
 
@@ -81,7 +81,7 @@ Look at the license plate once again. Looks like it is white. But there are so m
 
 **License plate in USA**
 
-![USA states license plate](img/fortnite-world-tour-1-license-plate.png)
+![USA states license plate](img/fortnite-world-tour-1-license-plate.webp)
 
 While looking at the photo once again, I noticed 2 things:
 1. This place has tropical or subtropical climate because of the lush and green vegetation, not like other USA states that have dry and mediterranean climate.
@@ -90,27 +90,27 @@ While looking at the photo once again, I noticed 2 things:
 
 **Palm Tree (orange square)**
 
-![Details](img/fortnite-world-tour-1-details.png)
+![Details](img/fortnite-world-tour-1-details.webp)
 
 ### Step 3: The Exact Location
 
 Okay so we got the state candidates, which are `Florida` and `Hawaii`. I'll start with Florida because Hawaii usually gives off these "island-ish" vibes, and this place doesn't. Now look at the big red sign in the green square. It says `LUCK` something! So let's search for "florida luck" on Google Maps and we'll get these places.
 
-![Gmaps search](img/fortnite-world-tour-1-gmaps.png)
+![Gmaps search](img/fortnite-world-tour-1-gmaps.webp)
 
 `Lucky Strike` looks promising so let's check its logo.
 
-![Lucky Strike logo](img/fortnite-world-tour-1-lucky.png)
+![Lucky Strike logo](img/fortnite-world-tour-1-lucky.webp)
 
 Yep! The red background and white letters match! Now let's examine the `Lucky Strike` locations in `Florida` one by one. And on the second attempt, BOOM, I got the right one!
 
 **Exact spot**
 
-![Lucky Strike Boca Raton](img/fortnite-world-tour-1-lucky-strike.png)
+![Lucky Strike Boca Raton](img/fortnite-world-tour-1-lucky-strike.webp)
 
 And there are our palm trees! The red square is where the photo was taken and the blue square marks the palm trees.
 
-![Palm trees](img/fortnite-world-tour-1-palm.png)
+![Palm trees](img/fortnite-world-tour-1-palm.webp)
 
 **Coordinate:** `26.3632797,-80.125903`
 
@@ -118,7 +118,7 @@ And there are our palm trees! The red square is where the photo was taken and th
 
 After looking around `Lucky Strike`, I didn't find any places named after a Fortnite location. So I chose to brute-force it with Google Maps search bar. I try to search for things like `boca raton florida golden grove`, `boca raton florida frosted flats`, etc. Eventually I got the right one: `boca raton florida paradise palms`! Btw I used [this](https://fortnite.fandom.com/wiki/Named_Locations) website to see all the Fortnite location names.
 
-![Paradise Palms Florida](img/fortnite-world-tour-1-paradise-palms.png)
+![Paradise Palms Florida](img/fortnite-world-tour-1-paradise-palms.webp)
 
 But when I clicked it, I still couldn't find any pin that said `Paradise Palms`. Well, I submitted `idk{paradise_palms_florida}` to the CTF platform anyway and it said correct, so we're good to go!
 
@@ -127,4 +127,4 @@ But when I clicked it, I still couldn't find any pin that said `Paradise Palms`.
 **BONUS!!**
 I still wanted to know what this `Paradise Palms` actually was, so I tried to look around using Street View and yep, I found it [here](https://www.google.com/maps/place/Paradise+Palms,+Boca+Raton,+FL+33486,+USA/@26.3557765,-80.128781,6a,45.8y,143.57h,86.05t/data=!3m7!1e1!3m5!1sv3Emd2Z6KLmHFpD5aS1wQw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D3.9524981886498978%26panoid%3Dv3Emd2Z6KLmHFpD5aS1wQw%26yaw%3D143.56662208995405!7i16384!8i8192!4m15!1m8!3m7!1s0x88d91ddb8abcb70f:0xb946c223ba81a303!2sParadise+Palms,+Boca+Raton,+FL+33486,+USA!3b1!8m2!3d26.3534111!4d-80.1261552!16s%2Fm%2F048s9c2!3m5!1s0x88d91ddb8abcb70f:0xb946c223ba81a303!8m2!3d26.3534111!4d-80.1261552!16s%2Fm%2F048s9c2?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)!
 
-![Paradise Palms Boca Raton Florida](img/fortnite-world-tour-1-bonus.png)
+![Paradise Palms Boca Raton Florida](img/fortnite-world-tour-1-bonus.webp)

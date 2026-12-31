@@ -48,9 +48,11 @@ It is a China's flag!
 Only two candidates left, `Air China Limited` and `Shenzhen Airlines`. Let's take a look at their planes.
 
 **Air China**
+
 ![Air China](img/sanity-check-air-china.webp)
 
 **Shenzhen Airlines**
+
 ![Shenzhen Airlines](img/sanity-check-shenzhen-airlines.webp)
 
 Yep this plane is from `Air China`! Shenzhen Airlines' planes don't have the blue strip unlike Air China.

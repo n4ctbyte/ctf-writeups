@@ -15,7 +15,7 @@
 > Answer format: idk{flightnumber} e.g. idk{JBU191}
 
 **Attachment:** `aeroplanee.png`
-![Sanity Check Challenge Image](img/sanity-check.png)
+![Sanity Check Challenge Image](img/sanity-check.webp)
 
 ---
 
@@ -25,11 +25,11 @@ From the photo, we got some informations:
 
 **1. What logo is this?**
 
-![Airline logo](img/sanity-check-airline.png)
+![Airline logo](img/sanity-check-airline.webp)
 
 Search for `airline logo with 5 pointed star` on Google and `Star Alliance` website will pop out. This is the `Star Alliance` logo, the world's largest airline alliance with 25 members from all over the world.
 
-![Star Alliance website](img/sanity-check-star-alliance-logo.png)
+![Star Alliance website](img/sanity-check-star-alliance-logo.webp)
 
 **Source:** [BaiduWiki](https://baike.baidu.com/en/item/Star%20Alliance/1506637)
 
@@ -39,7 +39,7 @@ Star Alliance has 25 members: `Air Canada - Canada`, `Air China Limited - China`
 
 Now, look at the country flag on the side of the plane.
 
-![Plane Flag](img/sanity-check-flag.png)
+![Plane Flag](img/sanity-check-flag.webp)
 
 It is a China's flag!
 
@@ -48,10 +48,10 @@ It is a China's flag!
 Only two candidates left, `Air China Limited` and `Shenzhen Airlines`. Let's take a look at their planes.
 
 **Air China**
-![Air China](img/sanity-check-air-china.png)
+![Air China](img/sanity-check-air-china.webp)
 
 **Shenzhen Airlines**
-![Shenzhen Airlines](img/sanity-check-shenzhen-airlines.png)
+![Shenzhen Airlines](img/sanity-check-shenzhen-airlines.webp)
 
 Yep this plane is from `Air China`! Shenzhen Airlines' planes don't have the blue strip unlike Air China.
 
@@ -59,21 +59,21 @@ Yep this plane is from `Air China`! Shenzhen Airlines' planes don't have the blu
 
 From the image, we can see that we'll board using gate `B47`.
 
-![Boarding gate](img/sanity-check-gate.png)
+![Boarding gate](img/sanity-check-gate.webp)
 
 Search `air china gate b47` and we'll see this website.
 
-![Gate b47 web](img/sanity-check-b47-web.png)
+![Gate b47 web](img/sanity-check-b47-web.webp)
 
 This website doesn't give the exact departure gate number instead they just put arrival gate `B` or `B B`. 
 
-![Web Trip.com](img/sanity-check-web-bb.png)
+![Web Trip.com](img/sanity-check-web-bb.webp)
 
 **Source:** [Trip.com](https://id.trip.com/flights/status-ca818/)
 
 Go to [FlightAware](https://www.flightaware.com/) and search for `ca818` (FlightAware uses `cca818` as the main name and `ca818` as alias so it will give the same result even if we search it with `ca818`).
 
-![CA818 details](img/sanity-check-ca818-details.png)
+![CA818 details](img/sanity-check-ca818-details.webp)
 **Source:** [FlightAware](https://www.flightaware.com/live/flight/CCA818)
 
 We can see that `CA818` route `IAD` to `PEK` boarded from gate `B47` so yes this is the right answer (well it's a different date but the same flight with same route most likely use the same gate).

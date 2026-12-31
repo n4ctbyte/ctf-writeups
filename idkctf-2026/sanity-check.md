@@ -27,7 +27,7 @@ From the photo, we got some informations:
 
 ![Airline logo](img/sanity-check-airline.webp)
 
-Search for `airline logo with 5 pointed star` on Google and `Star Alliance` website will pop out. This is the `Star Alliance` logo, the world's largest airline alliance with 25 members from all over the world.
+Search for `airline logo with 5 pointed star` on Google and `Star Alliance` page on BaiduWiki will pop out. This is the `Star Alliance` logo, the world's largest airline alliance with 25 members from all over the world.
 
 ![Star Alliance website](img/sanity-check-star-alliance-logo.webp)
 

@@ -22,7 +22,7 @@
 
 From the title `koreaboo`, the flag format contains `groupname`, `whistle`, and `arrested`, I thought this must be a K-POP group with song evolving "arrested" and "whistle". So I searched `"korea" "whistle" "arrest"` and got these results.
 
-![Search Result](img/koreaboo-search.png)
+![Search Result](img/koreaboo-search.webp)
 
 Okay let's continue with `illit` as the group name.
 
@@ -30,11 +30,11 @@ Okay let's continue with `illit` as the group name.
 
 Now only the game name left. Does ILLIT collaborated with games? I searched `illit collaboration with game` and got this.
 
-![ILLIT x EA SPORT](img/koreaboo-ea.png)
+![ILLIT x EA SPORT](img/koreaboo-ea.webp)
 
 But when I tried to submit `idk{eafc_illit}`, `idk{easport_illit}`, `idk{fcmobile_illit}`, etc I haven't get the correct flag. So it is not `EA SPORT FC`. Next, I looked again at the description and it says `Maybe I'll queue that game they played with them next round?`. So this game has `round`, `queue`, and can be `played with them`. So I searched `illit collaborations with games that has queue` and got this result.
 
-![ILLIT X LOL](img/koreaboo-reddit.png)
+![ILLIT X LOL](img/koreaboo-reddit.webp)
 
 I submitted `idk{leagueoflegends_illit}` and it's correct!
 

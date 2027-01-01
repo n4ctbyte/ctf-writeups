@@ -56,7 +56,7 @@ Look similar enough but I don't see the flag decoration. And when I go forward a
 
 Actually, we can solve this by just 1 step. One small detail that I ignored because I thought it was just a normal decoration. What is it? It is the `gnome` right in front of my eyes! It says `Lily Park` LOL. Well, pay more attention to small details next time I guess.
 
-![Gnome](img/pottuh-gnome.png)
+![Gnome](img/pottuh-gnome.webp)
 
 **BONUS AGAIN!**
 
